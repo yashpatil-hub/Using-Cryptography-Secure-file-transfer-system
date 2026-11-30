@@ -1,0 +1,10 @@
+CONFIDENTIAL NETWORK SECURITY REPORT
+
+Project: Secure File Transfer System
+Classification: Confidential
+
+This sample file is being transferred securely.
+Only the authorized receiver should read it.
+
+This is dummy training content. Do not replace it with real confidential
+data when taking screenshots or publishing the project repository.
